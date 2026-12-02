@@ -11,80 +11,207 @@
         gtag('config', 'G-6CCQVJ0QKC');
     </script>
     <link rel="icon" type="image/x-icon" href="../favicon.ico?">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Helping founders go direct with their comms">
     <title>Rostra - About Us</title>
     <style>
+        /* Berkshire Hathaway look, one week only. Revert this commit to restore the original. */
+        html {
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+
         body {
-            justify-content: center;
-            align-items: center;
-            max-width: 600px;
-            margin: auto;
+            margin: 8px;
+            background: #FFFFFF;
+            color: #000080;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 14px;
         }
 
-        @media screen and (max-width: 600px) {
-            body {
-                margin: 10px;
-            }
+        a,
+        a:visited,
+        a:hover,
+        a:active {
+            color: #800080;
+            text-decoration: underline;
         }
 
+        hr {
+            border: 0;
+            border-top: 1px solid #9A9A9A;
+            border-bottom: 1px solid #EEEEEE;
+            height: 0;
+            margin: 8px 0;
+        }
+
+        .masthead {
+            text-align: center;
+            font-weight: bold;
+            margin: 0 0 16px;
+        }
+
+        .masthead .big {
+            font-size: 32px;
+        }
+
+        .masthead .mid {
+            font-size: 18px;
+        }
+
+        .masthead .small {
+            font-size: 13px;
+        }
+
+        .masthead .official {
+            font-size: 16px;
+        }
+
+        h1,
         h3 {
-            color: #000;
-            font-size: 1.5em;
-            font-weight: bold;
-            padding-block: 2px;
-
+            display: list-item;
+            list-style: disc outside;
+            color: #000080;
+            font-size: 10px;
+            font-weight: normal;
+            margin: 14px 0 3px;
         }
 
-        h1 {
-            color: #000;
-            font-size: 2.5em;
-            font-weight: bold;
-            padding-block: 2px;
+        .ad {
+            text-align: center;
+            font-size: 10px;
+            margin: 16px 0;
+        }
 
+        .ad img {
+            border: 0;
+            vertical-align: bottom;
+        }
+
+        .comments,
+        .footer {
+            font-size: 13px;
+        }
+
+        table.cols {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table.cols td {
+            width: 50%;
+            vertical-align: top;
+            padding: 0 16px 0 40px;
+        }
+
+        table.cols td.full {
+            width: auto;
+        }
+
+        table.cols ul {
+            padding-left: 0;
+        }
+
+        table.cols p,
+        table.cols li {
+            font-size: 10px;
+        }
+
+        table.cols p {
+            margin: 0 0 6px;
+        }
+
+        table.cols li {
+            margin-bottom: 6px;
         }
 
         li {
             margin-bottom: 15px;
-            line-height: 1.5;
+        }
+
+        /* Phones show this page zoomed out, like Berkshire's. These sizes match how Berkshire's page renders there. */
+        @media only screen and (max-device-width: 600px) {
+            .masthead .big {
+                font-size: 34px;
+            }
+
+            .masthead .mid {
+                font-size: 28px;
+            }
+
+            .masthead .small {
+                font-size: 22px;
+            }
+
+            .ad {
+                font-size: 17px;
+            }
+
+            .comments,
+            .footer {
+                font-size: 22px;
+            }
         }
     </style>
 </head>
 
 <body>
-    <h3>About Us</h3>
+    <p class="masthead"><span class="big">R</span><span class="mid">OSTRA</span> <span class="small">LLC</span><br>
+        <span class="official">Official Home Page</span></p>
+    <hr>
+    <table class="cols">
+        <tr>
+            <td class="full" colspan="2">
+    <h3>About us</h3>
     <p>Rostra is a strategic advisory firm founded by <a href="https://x.com/lulumeservey">Lulu Cheng Meservey</a>. We help founders go direct
         with their comms.</p>
     <p>Here are some nice things people have said about us:</p>
-    <ul>
-        <li>Nat Friedman: "Lulu is simply the best in the world."</li>
-        <li>Palmer Luckey: "Lulu was instrumental in putting Anduril on the map and I couldn't imagine our trajectory
-            without her help."</li>
-        <li>Eric Glyman: "Rostra is the Special Ops team of comms. They do things nobody else can. They're technical,
-            extremely gifted at their craft, and kind."</li>
-        <li>Sam Altman: "Lulu is one of the few people who actually understands how communication works in the
-            current world. This alone would be extremely valuable, but she also has a deeply strategic lens, courage,
-            excellent instincts on when to do what, and a very clear style."</li>
-        <li>Bari Weiss: "If you can’t think, you can’t write. Perhaps that’s why so many people who are supposed experts
-            in communications are such poor communicators. I love Lulu because she thinks clearly, writes boldly, and
-            isn’t afraid of taking risks."</li>
-        <li>Brian Armstrong: "Going Direct is the right strategy for comms in today's world. And Lulu basically
-            created the movement."</li>
-        <li>Scott Wu: "Rostra is the best in the business. They've worked with us from before the Devin launch
-            and have been deeply helpful every step of the way."</li>
-        <li>Mikey Shulman: "Having Rostra on our side has made me feel like having the cheat codes in a video game.
-            Seeing them operate in all situations, from exciting company news to a PR crisis makes me regret not
-            partnering with them the day we started Suno. The real magic is that Lulu and the Rostra team feel like part
-            of the company — I’ve never felt that with any other external firm or consultant."</li>
-        <li>David Holz: "Whenever I need comms advice I go to Lulu, she's the best!"</li>
-    </ul>
-    <p>To get in touch - <a href="mailto:team@rostra.co" target="_blank">email us</a>.
-        <br />
-        <br />
-        <img src="../rostra-wordmark.png" alt="Rostra"
-            style="width:33%;max-width:200px; margin: 0 auto; display: block">
+            </td>
+        </tr>
+        <tr>
+            <td>
+    <h3>Nat Friedman</h3>
+    <p>"Lulu is simply the best in the world."</p>
+    <h3>Palmer Luckey</h3>
+    <p>"Lulu was instrumental in putting Anduril on the map and I couldn't imagine our trajectory without her help."</p>
+    <h3>Eric Glyman</h3>
+    <p>"Rostra is the Special Ops team of comms. They do things nobody else can. They're technical, extremely gifted at their craft, and kind."</p>
+    <h3>Sam Altman</h3>
+    <p>"Lulu is one of the few people who actually understands how communication works in the current world. This alone would be extremely valuable, but she also has a deeply strategic lens, courage, excellent instincts on when to do what, and a very clear style."</p>
+    <h3>Bari Weiss</h3>
+    <p>"If you can’t think, you can’t write. Perhaps that’s why so many people who are supposed experts in communications are such poor communicators. I love Lulu because she thinks clearly, writes boldly, and isn’t afraid of taking risks."</p>
+            </td>
+            <td>
+    <h3>Brian Armstrong</h3>
+    <p>"Going Direct is the right strategy for comms in today's world. And Lulu basically created the movement."</p>
+    <h3>Scott Wu</h3>
+    <p>"Rostra is the best in the business. They've worked with us from before the Devin launch and have been deeply helpful every step of the way."</p>
+    <h3>Mikey Shulman</h3>
+    <p>"Having Rostra on our side has made me feel like having the cheat codes in a video game. Seeing them operate in all situations, from exciting company news to a PR crisis makes me regret not partnering with them the day we started Suno. The real magic is that Lulu and the Rostra team feel like part of the company — I’ve never felt that with any other external firm or consultant."</p>
+    <h3>David Holz</h3>
+    <p>"Whenever I need comms advice I go to Lulu, she's the best!"</p>
+            </td>
+        </tr>
+        <tr>
+            <td class="full" colspan="2">
+    <p>To get in touch - <a href="mailto:team@rostra.co" target="_blank">email us</a>.</p>
+            </td>
+        </tr>
+    </table>
 
-    <p style="text-align: center;"><a href='https://rostra.co'>Homepage</a></p>
+    <hr>
+    <p class="ad"><a href="http://www.geico.com/"><img src="../geico.png" alt="GEICO logo" width="75" height="15"></a><br>
+        FOR A FREE CAR INSURANCE RATE QUOTE THAT COULD SAVE YOU SUBSTANTIAL MONEY<br>
+        <a href="http://www.geico.com/">WWW.GEICO.COM</a> OR CALL 1-888-395-6349, 24 HOURS A DAY</p>
+    <hr>
+    <p class="comments">If you have any comments about our WEB page, you can write us at the email address shown above.
+        However, due to the limited number of personnel in our corporate office, we are unable to provide a direct
+        response.</p>
+    <hr>
+
+    <div class="footer">
+        <p><a href='https://rostra.co'>Homepage</a></p>
+        <p>Copyright © 2026 <b>Rostra LLC</b></p>
+    </div>
 
 </body>
 
